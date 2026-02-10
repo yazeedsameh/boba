@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Iron Man | Tony Stark</title>
+    
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+        }
+
+        header {
+            background-color: #8b0000;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 40px;
+        }
+
+        nav {
+            background-color: #111;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #f5c542;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            padding: 30px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #f5c542;
+            border-bottom: 2px solid #f5c542;
+            padding-bottom: 5px;
+        }
+
+        .image-box {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .image-box img {
+            width: 300px;
+            max-width: 90%;
+            border-radius: 10px;
+            box-shadow:  15px rgba(255, 215, 0, 0.6);
+        }
+
+        footer {
+            background-color: #111;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            color: #aaa;
+        }
+
+        button {
+            background-color: #f5c542;
+            color: #000;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #ffd700;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Iron Man</h1>
+    <p>Tony Stark – Genius, Billionaire, Engineer</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#suit">Iron Man Suit</a>
+    <a href="#jarvis">J.A.R.V.I.S</a>
+</nav>
+
+<div class="container">
+
+    <div class="section" id="about">
+        <h2>About Iron Man</h2>
+        <p>
+            Iron Man is a Marvel superhero portrayed by Tony Stark, a brilliant engineer and inventor.
+            Using his intelligence and advanced technology, Tony created the Iron Man suit to protect
+            the world and fight powerful enemies.
+        </p>
+    </div>
+
+    <div class="image-box">
+        <img src="data:image/webp;base64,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" alt="Iron Man">
+    </div>
+
+    <div class="section" id="suit">
+        <h2>Iron Man Suit</h2>
+        <p>
+            The Iron Man suit is powered by an Arc Reactor and includes advanced weapons, flight systems,
+            artificial intelligence, and high-strength armor.
+        </p>
+    </div>
+
+    <div class="section" id="jarvis">
+        <h2>J.A.R.V.I.S</h2>
+        <p>
+            J.A.R.V.I.S (Just A Rather Very Intelligent System) is Tony Stark’s artificial intelligence
+            assistant, helping him analyze data, control the suit, and make smart decisions.
+        </p>
+        <button onclick="alert('Welcome, Sir. J.A.R.V.I.S is online.')">
+            Activate J.A.R.V.I.S
+        </button>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 | Iron Man Fan Page | Made by Yazeed
+</footer>
+
+</body>
+</html>
